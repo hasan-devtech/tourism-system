@@ -1,0 +1,1025 @@
+{
+    "countries": [
+      {
+        "name": "United States",
+        "cities": [
+          {
+            "name": "New York",
+            "addresses": [
+              "742 Evergreen Terrace",
+              "123 Elm Street",
+              "456 Oak Avenue"
+            ]
+          },
+          {
+            "name": "Los Angeles",
+            "addresses": [
+              "789 Hollywood Blvd",
+              "101 Sunset Boulevard",
+              "202 Santa Monica Blvd"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Canada",
+        "cities": [
+          {
+            "name": "Toronto",
+            "addresses": [
+              "123 King Street W",
+              "456 Yonge Street",
+              "789 Queen Street W"
+            ]
+          },
+          {
+            "name": "Vancouver",
+            "addresses": [
+              "101 Granville Street",
+              "202 Robson Street",
+              "303 Davie Street"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "United Kingdom",
+        "cities": [
+          {
+            "name": "London",
+            "addresses": [
+              "221B Baker Street",
+              "10 Downing Street",
+              "Buckingham Palace"
+            ]
+          },
+          {
+            "name": "Manchester",
+            "addresses": [
+              "1 Deansgate",
+              "2 Victoria Street",
+              "3 Piccadilly Gardens"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "France",
+        "cities": [
+          {
+            "name": "Paris",
+            "addresses": [
+              "75001 Paris",
+              "5 Avenue des Champs-Élysées",
+              "6 Rue de Rivoli"
+            ]
+          },
+          {
+            "name": "Lyon",
+            "addresses": [
+              "1 Place Bellecour",
+              "2 Rue de la République",
+              "3 Quai de la Pêcherie"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Germany",
+        "cities": [
+          {
+            "name": "Berlin",
+            "addresses": [
+              "Brandenburg Gate",
+              "Unter den Linden 1",
+              "Alexanderplatz 3"
+            ]
+          },
+          {
+            "name": "Munich",
+            "addresses": [
+              "Marienplatz 1",
+              "Bavaria Statue",
+              "Nymphenburg Palace"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Italy",
+        "cities": [
+          {
+            "name": "Rome",
+            "addresses": [
+              "Via del Corso 1",
+              "Colosseum",
+              "Vatican City"
+            ]
+          },
+          {
+            "name": "Milan",
+            "addresses": [
+              "Duomo Square",
+              "Galleria Vittorio Emanuele II",
+              "Sforza Castle"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Spain",
+        "cities": [
+          {
+            "name": "Madrid",
+            "addresses": [
+              "Puerta del Sol",
+              "Gran Vía",
+              "Plaza Mayor"
+            ]
+          },
+          {
+            "name": "Barcelona",
+            "addresses": [
+              "La Rambla",
+              "Sagrada Familia",
+              "Park Güell"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Australia",
+        "cities": [
+          {
+            "name": "Sydney",
+            "addresses": [
+              "Opera House",
+              "Harbour Bridge",
+              "Bondi Beach"
+            ]
+          },
+          {
+            "name": "Melbourne",
+            "addresses": [
+              "Federation Square",
+              "Queen Victoria Market",
+              "Royal Botanic Gardens"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Brazil",
+        "cities": [
+          {
+            "name": "Rio de Janeiro",
+            "addresses": [
+              "Copacabana Beach",
+              "Sugarloaf Mountain",
+              "Christ the Redeemer"
+            ]
+          },
+          {
+            "name": "São Paulo",
+            "addresses": [
+              "Avenida Paulista",
+              "Ibirapuera Park",
+              "Liberdade"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "South Africa",
+        "cities": [
+          {
+            "name": "Cape Town",
+            "addresses": [
+              "Table Mountain",
+              "Victoria & Alfred Waterfront",
+              "Robben Island"
+            ]
+          },
+          {
+            "name": "Johannesburg",
+            "addresses": [
+              "Sandton City",
+              "Nelson Mandela Square",
+              "Apartheid Museum"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "China",
+        "cities": [
+          {
+            "name": "Beijing",
+            "addresses": [
+              "Forbidden City",
+              "Tiananmen Square",
+              "Great Wall"
+            ]
+          },
+          {
+            "name": "Shanghai",
+            "addresses": [
+              "The Bund",
+              "Oriental Pearl Tower",
+              "Nanjing Road"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Japan",
+        "cities": [
+          {
+            "name": "Tokyo",
+            "addresses": [
+              "Shibuya Crossing",
+              "Tokyo Tower",
+              "Asakusa"
+            ]
+          },
+          {
+            "name": "Kyoto",
+            "addresses": [
+              "Kinkaku-ji",
+              "Fushimi Inari Shrine",
+              "Gion"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "India",
+        "cities": [
+          {
+            "name": "Mumbai",
+            "addresses": [
+              "Gateway of India",
+              "Marine Drive",
+              "Colaba Causeway"
+            ]
+          },
+          {
+            "name": "Bangalore",
+            "addresses": [
+              "M.G. Road",
+              "UB City",
+              "Lalbagh Botanical Garden"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Singapore",
+        "cities": [
+          {
+            "name": "Singapore",
+            "addresses": [
+              "Marina Bay Sands",
+              "Orchard Road",
+              "Sentosa Island"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Thailand",
+        "cities": [
+          {
+            "name": "Bangkok",
+            "addresses": [
+              "Grand Palace",
+              "Khao San Road",
+              "Chatuchak Market"
+            ]
+          },
+          {
+            "name": "Chiang Mai",
+            "addresses": [
+              "Old City",
+              "Nimmanhaemin",
+              "Doi Suthep"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Vietnam",
+        "cities": [
+          {
+            "name": "Hanoi",
+            "addresses": [
+              "Hoan Kiem Lake",
+              "Old Quarter",
+              "Temple of Literature"
+            ]
+          },
+          {
+            "name": "Ho Chi Minh City",
+            "addresses": [
+              "Ben Thanh Market",
+              "Bui Vien Street",
+              "War Remnants Museum"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Malaysia",
+        "cities": [
+          {
+            "name": "Kuala Lumpur",
+            "addresses": [
+              "Petronas Towers",
+              "Bukit Bintang",
+              "KLCC Park"
+            ]
+          },
+          {
+            "name": "Penang",
+            "addresses": [
+              "George Town",
+              "Batu Ferringhi",
+              "Penang Hill"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Philippines",
+        "cities": [
+          {
+            "name": "Manila",
+            "addresses": [
+              "Intramuros",
+              "Rizal Park",
+              "Makati Central Business District"
+            ]
+          },
+          {
+            "name": "Cebu",
+            "addresses": [
+              "Colon Street",
+              "Cebu IT Park",
+              "Taoist Temple"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Indonesia",
+        "cities": [
+          {
+            "name": "Jakarta",
+            "addresses": [
+              "Monas",
+              "Kota Tua",
+              "Jalan Thamrin"
+            ]
+          },
+          {
+            "name": "Bali",
+            "addresses": [
+              "Kuta Beach",
+              "Uluwatu Temple",
+              "Ubud"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Pakistan",
+        "cities": [
+          {
+            "name": "Karachi",
+            "addresses": [
+              "Clifton",
+              "Karimabad",
+              "Saddar"
+            ]
+          },
+          {
+            "name": "Lahore",
+            "addresses": [
+              "Gulberg",
+              "Shalimar Gardens",
+              "Anarkali Bazaar"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Bangladesh",
+        "cities": [
+          {
+            "name": "Dhaka",
+            "addresses": [
+              "Banani",
+              "Gulshan",
+              "Dhanmondi"
+            ]
+          },
+          {
+            "name": "Chittagong",
+            "addresses": [
+              "Foy's Lake",
+              "Patenga Beach",
+              "Shantibagh"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Nepal",
+        "cities": [
+          {
+            "name": "Kathmandu",
+            "addresses": [
+              "Thamel",
+              "Patan Durbar Square",
+              "Boudhanath Stupa"
+            ]
+          },
+          {
+            "name": "Pokhara",
+            "addresses": [
+              "Phewa Lake",
+              "Davis Falls",
+              "World Peace Pagoda"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Sri Lanka",
+        "cities": [
+          {
+            "name": "Colombo",
+            "addresses": [
+              "Galle Face Green",
+              "Pettah",
+              "Fort"
+            ]
+          },
+          {
+            "name": "Kandy",
+            "addresses": [
+              "Temple of the Tooth",
+              "Kandy Lake",
+              "Peradeniya Botanical Gardens"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Iran",
+        "cities": [
+          {
+            "name": "Tehran",
+            "addresses": [
+              "Azadi Tower",
+              "Golestan Palace",
+              "Tajrish Bazaar"
+            ]
+          },
+          {
+            "name": "Isfahan",
+            "addresses": [
+              "Naqsh-e Jahan Square",
+              "Si-o-se-pol Bridge",
+              "Vank Cathedral"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Turkey",
+        "cities": [
+          {
+            "name": "Istanbul",
+            "addresses": [
+              "Hagia Sophia",
+              "Blue Mosque",
+              "Grand Bazaar"
+            ]
+          },
+          {
+            "name": "Ankara",
+            "addresses": [
+              "Atatürk Mausoleum",
+              "Anıtkabir",
+              "Kocatepe Mosque"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Saudi Arabia",
+        "cities": [
+          {
+            "name": "Riyadh",
+            "addresses": [
+              "Kingdom Centre",
+              "Al Faisaliyah Center",
+              "Riyadh Zoo"
+            ]
+          },
+          {
+            "name": "Jeddah",
+            "addresses": [
+              "King Fahd's Fountain",
+              "Corniche",
+              "Al-Balad"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "United Arab Emirates",
+        "cities": [
+          {
+            "name": "Dubai",
+            "addresses": [
+              "Burj Khalifa",
+              "Dubai Mall",
+              "Palm Jumeirah"
+            ]
+          },
+          {
+            "name": "Abu Dhabi",
+            "addresses": [
+              "Sheikh Zayed Grand Mosque",
+              "Louvre Abu Dhabi",
+              "Corniche Beach"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Qatar",
+        "cities": [
+          {
+            "name": "Doha",
+            "addresses": [
+              "Museum of Islamic Art",
+              "Souq Waqif",
+              "The Pearl-Qatar"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Kuwait",
+        "cities": [
+          {
+            "name": "Kuwait City",
+            "addresses": [
+              "Kuwait Towers",
+              "Grand Mosque",
+              "The Avenues"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Oman",
+        "cities": [
+          {
+            "name": "Muscat",
+            "addresses": [
+              "Sultan Qaboos Grand Mosque",
+              "Royal Opera House",
+              "Muttrah Souq"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Jordan",
+        "cities": [
+          {
+            "name": "Amman",
+            "addresses": [
+              "Roman Theater",
+              "Citadel Hill",
+              "Rainbow Street"
+            ]
+          },
+          {
+            "name": "Petra",
+            "addresses": [
+              "Treasury",
+              "Monastery",
+              "Siq"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Lebanon",
+        "cities": [
+          {
+            "name": "Beirut",
+            "addresses": [
+              "Martyrs' Square",
+              "Corniche",
+              "Hamra Street"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Iraq",
+        "cities": [
+          {
+            "name": "Baghdad",
+            "addresses": [
+              "Al-Shaheed Monument",
+              "Baghdad International Airport",
+              "Zawraa Park"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Syria",
+        "cities": [
+          {
+            "name": "Damascus",
+            "addresses": [
+              "Umayyad Mosque",
+              "Old City",
+              "Al-Hamidiyah Souq"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Yemen",
+        "cities": [
+          {
+            "name": "Sanaa",
+            "addresses": [
+              "Old City",
+              "Grand Mosque",
+              "Sanaa Old City"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Egypt",
+        "cities": [
+          {
+            "name": "Cairo",
+            "addresses": [
+              "Pyramids of Giza",
+              "Egyptian Museum",
+              "Tahrir Square"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Libya",
+        "cities": [
+          {
+            "name": "Tripoli",
+            "addresses": [
+              "Old City",
+              "Martyrs' Square",
+              "Arch of Marcus Aurelius"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Tunisia",
+        "cities": [
+          {
+            "name": "Tunis",
+            "addresses": [
+              "Medina of Tunis",
+              "Bardo Museum",
+              "Carthage"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Algeria",
+        "cities": [
+          {
+            "name": "Algiers",
+            "addresses": [
+              "Khemis El-Khechna",
+              "Algiers Kasbah",
+              "Notre Dame d'Afrique"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Morocco",
+        "cities": [
+          {
+            "name": "Casablanca",
+            "addresses": [
+              "Hassan II Mosque",
+              "Royal Palace",
+              "Corniche"
+            ]
+          },
+          {
+            "name": "Marrakech",
+            "addresses": [
+              "Jemaa el-Fnaa",
+              "Majorelle Garden",
+              "Koutoubia Mosque"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Mauritania",
+        "cities": [
+          {
+            "name": "Nouakchott",
+            "addresses": [
+              "Nouakchott Port",
+              "Place des Martyrs",
+              "National Museum"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Senegal",
+        "cities": [
+          {
+            "name": "Dakar",
+            "addresses": [
+              "Goree Island",
+              "Dakar Cathedral",
+              "African Renaissance Monument"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Ghana",
+        "cities": [
+          {
+            "name": "Accra",
+            "addresses": [
+              "Independence Arch",
+              "Labadi Beach",
+              "Kwame Nkrumah Mausoleum"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Nigeria",
+        "cities": [
+          {
+            "name": "Lagos",
+            "addresses": [
+              "Victoria Island",
+              "Lekki Conservation Centre",
+              "National Museum"
+            ]
+          },
+          {
+            "name": "Abuja",
+            "addresses": [
+              "Aso Rock",
+              "National Assembly",
+              "Jabi Lake"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "South Sudan",
+        "cities": [
+          {
+            "name": "Juba",
+            "addresses": [
+              "Nile Avenue",
+              "Juba Stadium",
+              "Freedom Bridge"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Ethiopia",
+        "cities": [
+          {
+            "name": "Addis Ababa",
+            "addresses": [
+              "National Museum",
+              "Holy Trinity Cathedral",
+              "Meskel Square"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Kenya",
+        "cities": [
+          {
+            "name": "Nairobi",
+            "addresses": [
+              "Kenya National Museum",
+              "Karen Blixen Museum",
+              "Giraffe Centre"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Uganda",
+        "cities": [
+          {
+            "name": "Kampala",
+            "addresses": [
+              "Kasubi Tombs",
+              "Gaddafi National Mosque",
+              "Uganda Museum"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Rwanda",
+        "cities": [
+          {
+            "name": "Kigali",
+            "addresses": [
+              "Kigali Genocide Memorial",
+              "Kimironko Market",
+              "Inema Arts Center"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Burundi",
+        "cities": [
+          {
+            "name": "Bujumbura",
+            "addresses": [
+              "Rusizi National Park",
+              "Gitega Museum",
+              "Bujumbura Beach"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Tanzania",
+        "cities": [
+          {
+            "name": "Dar es Salaam",
+            "addresses": [
+              "Kariakoo Market",
+              "National Museum",
+              "Azam Marine"
+            ]
+          },
+          {
+            "name": "Dodoma",
+            "addresses": [
+              "Dodoma Cathedral",
+              "Parliament House",
+              "Nyerere Square"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Zambia",
+        "cities": [
+          {
+            "name": "Lusaka",
+            "addresses": [
+              "Kabulonga",
+              "Manda Hill",
+              "Lusaka National Museum"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Zimbabwe",
+        "cities": [
+          {
+            "name": "Harare",
+            "addresses": [
+              "National Gallery",
+              "Harare Gardens",
+              "Mbare Musika"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Botswana",
+        "cities": [
+          {
+            "name": "Gaborone",
+            "addresses": [
+              "Botswana National Museum",
+              "Gaborone Dam",
+              "Mokolodi Nature Reserve"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Namibia",
+        "cities": [
+          {
+            "name": "Windhoek",
+            "addresses": [
+              "Christuskirche",
+              "National Museum",
+              "Zoo Park"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Mauritius",
+        "cities": [
+          {
+            "name": "Port Louis",
+            "addresses": [
+              "Caudan Waterfront",
+              "Le Pouce Mountain",
+              "Port Louis Market"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Seychelles",
+        "cities": [
+          {
+            "name": "Victoria",
+            "addresses": [
+              "Seychelles National Botanical Gardens",
+              "Victoria Clocktower",
+              "Beau Vallon"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Malawi",
+        "cities": [
+          {
+            "name": "Lilongwe",
+            "addresses": [
+              "Lilongwe Wildlife Centre",
+              "Old Town",
+              "Kamuzu Central Hospital"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Swaziland",
+        "cities": [
+          {
+            "name": "Mbabane",
+            "addresses": [
+              "Mbabane Market",
+              "Swazi Cultural Village",
+              "Royal Swazi Spa"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Lesotho",
+        "cities": [
+          {
+            "name": "Maseru",
+            "addresses": [
+              "Lesotho National Museum",
+              "Maseru Bridge",
+              "Thaba-Bosiu"
+            ]
+          }
+        ]
+      }
+    ]
+  }
+  
